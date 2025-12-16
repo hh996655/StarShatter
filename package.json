@@ -1,0 +1,26 @@
+{
+  "name": "starshatter-asteroids",
+  "version": "1.0.0",
+  "description": "A classic Asteroids arcade game built with HTML5 Canvas and vanilla JavaScript",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 28787",
+    "dev": "npx http-server -p 28787 -c-1",
+    "test": "npx playwright test",
+    "test:install": "npx playwright install"
+  },
+  "keywords": [
+    "asteroids",
+    "game",
+    "html5",
+    "canvas",
+    "javascript",
+    "arcade"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "@playwright/test": "^1.38.1"
+  }
+}
